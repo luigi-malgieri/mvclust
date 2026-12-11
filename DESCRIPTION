@@ -1,0 +1,12 @@
+Package: mvclust
+Title: Dirichlet Coupling for Multiview Clustering
+Version: 0.0.1
+Authors@R: person("Luigi", "Malgieri", email = "luigi.malgieri@duke.edu",
+    role = c("aut", "cre"))
+Description: Implements the DIRECT model for multiview clustering, with
+    Gaussian samplers and prior simulation for the accompanying study.
+License: GPL (>= 2)
+Imports: Rcpp (>= 1.1.1)
+LinkingTo: Rcpp, RcppArmadillo
+SystemRequirements: C++17
+Encoding: UTF-8

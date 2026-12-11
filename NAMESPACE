@@ -1,0 +1,5 @@
+useDynLib(mvclust, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+export(mv_collapsed)
+export(mv_conditional)
+export(simulate_no_likelihood_multiview)
